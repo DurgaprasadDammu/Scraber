@@ -1,0 +1,22 @@
+# Secrets & local credentials
+telegram_config.json
+serpapi_config.json
+.env
+
+# Runtime logs, PID, and generated tracker state
+tracker.log
+tracker.pid
+alerts.log
+alert_state.json
+price_history.csv
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
