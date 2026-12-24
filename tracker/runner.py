@@ -174,7 +174,7 @@ def setup_serpapi() -> None:
 
   save_serpapi_config(api_key)
   print(f'Saved API key to {config.SERPAPI_CONFIG_FILE.name}.')
-  print('Run `scrab.py` to test fetching your watchlist, or start `start_tracker.bat` (every 5 hours).')
+  print('Run `scrab.py` to test fetching your watchlist, or start `start_tracker.bat` (every 24 hours).')
 
 
 def test_telegram() -> bool:
