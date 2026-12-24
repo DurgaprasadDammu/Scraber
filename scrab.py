@@ -106,7 +106,7 @@ def main() -> None:
     details = get_product_details(args.url.strip())
     if details:
       evaluate_and_record(details, target_price=args.target, respect_cooldown=False)
-      print(f'Price history saved to: {config.HISTORY_FILE}')
+      print(f'Price history saved to: {config.EXCEL_HISTORY_FILE}')
     return
 
   if args.loop:
