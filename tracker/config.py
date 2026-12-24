@@ -11,7 +11,7 @@ ALERT_STATE_FILE = BASE_DIR / 'alert_state.json'
 PID_FILE = BASE_DIR / 'tracker.pid'
 TRACKER_LOG_FILE = BASE_DIR / 'tracker.log'
 
-DEFAULT_INTERVAL_MINUTES = 300
+DEFAULT_INTERVAL_MINUTES = 1440
 SERPAPI_ENDPOINT = 'https://serpapi.com/search.json'
 
 HEADERS = {
