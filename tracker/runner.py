@@ -205,7 +205,7 @@ def check_watchlist(delay_seconds: float = 2.5) -> None:
     if idx < len(items) - 1:
       time.sleep(delay_seconds)
 
-  print(f'Price history saved to: {config.HISTORY_FILE}')
+  print(f'Price history saved to: {config.EXCEL_HISTORY_FILE}')
 
 
 def run_background_loop(interval_minutes: float, headless: bool = False) -> None:

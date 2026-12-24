@@ -3,6 +3,7 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent.parent
 WATCHLIST_FILE = BASE_DIR / 'watchlist.json'
 HISTORY_FILE = BASE_DIR / 'price_history.csv'
+EXCEL_HISTORY_FILE = BASE_DIR / 'price_history.xlsx'
 ALERTS_LOG_FILE = BASE_DIR / 'alerts.log'
 TELEGRAM_CONFIG_FILE = BASE_DIR / 'telegram_config.json'
 SERPAPI_CONFIG_FILE = BASE_DIR / 'serpapi_config.json'

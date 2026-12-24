@@ -9,6 +9,7 @@ tracker.pid
 alerts.log
 alert_state.json
 price_history.csv
+price_history.xlsx
 
 # Python artifacts
 __pycache__/
